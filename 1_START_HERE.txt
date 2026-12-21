@@ -3,7 +3,7 @@
 ==============================================================================
 
 WHAT THIS DOES
-  Turns this Windows 11 computer into a "network boot server" so other
+  Turns a Windows computer into a "network boot server" so other
   computers can boot installers and tools over the network, with no USB
   sticks. Nothing gets installed on your computer. When you are done, you
   delete one folder.
@@ -61,7 +61,7 @@ STEP 4 - Settings inside Tiny PXE Server
 ------------------------------------------------------------------------------
   (Labels can differ a little between versions. Match them as best you can.)
 
-    Option 54 / Server IP ..... your Wi-Fi adapter's IP (from Step 1)
+    Option 54 / Server IP ..... your computers IP (from Step 1)
     proxyDHCP ................. CHECKED (ON)
          This lets your router keep handing out normal addresses. Do NOT
          run a second normal DHCP server on your home network.
