@@ -65,7 +65,7 @@ STEP 4 - Settings inside Tiny PXE Server
     proxyDHCP ................. CHECKED (ON)
          This lets your router keep handing out normal addresses. Do NOT
          run a second normal DHCP server on your home network.
-    Boot file / Filename ...... netboot.xyz.efi
+    Boot file / Filename ...... netboot.xyz.efi  (**Please use the version of this downloaded from THIS repo, the one auto-downloaded is depricated!)**
     Root / TFTP folder ........ the PXE folder on your Desktop
     Then click ................ Online
 
